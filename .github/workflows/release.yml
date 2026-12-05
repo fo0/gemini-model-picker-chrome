@@ -41,6 +41,7 @@ jobs:
           path: |
             dist/gemini-model-picker-chrome.zip
           if-no-files-found: error
+          retention-days: 7
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
